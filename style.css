@@ -34,9 +34,7 @@ h1 {
 }
 
 .cursor {
-  display: inline-block;
-  background: #fff;
-  width: 3px;
+ 
   animation: blink 0.8s infinite;
 }
 
