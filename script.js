@@ -1,8 +1,8 @@
 const textArray = [
   "Crafting words, one letter at a time...",
-  "Building effects with recursion 🔁",
-  "Type. Pause. Delete. Repeat. ⌨️",
-  "Project 7/20 — The Typewriter Effect 🚀"
+  "Building effects with recursion",
+  "Type. Pause. Delete. Repeat.",
+  "Project 7/20 — The Typewriter Effect"
 ];
 
 const typewriter = document.getElementById("typewriter");
